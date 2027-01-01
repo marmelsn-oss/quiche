@@ -70,7 +70,7 @@ futures = { version = "0.3" }
 futures-util = { version = "0.3", default-features = false }
 h3i = { version = "0.7", path = "./h3i", default-features = false }
 hashlink = { version = "0.12.1" }
-ipnetwork = { version = "0.21" }
+ipnetwork = { version = "0.22" }
 # Temporarily cap libc below 0.2.190, which breaks `backtrace` on iOS.
 # See https://github.com/rust-lang/libc/issues/5601.
 libc = { version = ">=0.2.76, <0.2.190", default-features = false }
